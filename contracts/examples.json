@@ -1,0 +1,155 @@
+{
+  "telemetry_examples": {
+    "device1_salon": {
+      "topic": "classroom/device1/telemetry",
+      "payload": {
+        "temperature": 21.5,
+        "humidity": 45.0,
+        "battery": 87,
+        "timestamp": 1704634200000
+      }
+    },
+    "device2_cuisine": {
+      "topic": "classroom/device2/telemetry",
+      "payload": {
+        "temperature": 22.0,
+        "humidity": 52.0,
+        "battery": 92,
+        "timestamp": 1704634200000
+      }
+    },
+    "device3_chambre": {
+      "topic": "classroom/device3/telemetry",
+      "payload": {
+        "temperature": 19.8,
+        "humidity": 50.0,
+        "battery": 75,
+        "timestamp": 1704634200000
+      }
+    },
+    "device4_bureau": {
+      "topic": "classroom/device4/telemetry",
+      "payload": {
+        "temperature": 20.5,
+        "humidity": 48.0,
+        "battery": 88,
+        "timestamp": 1704634200000
+      }
+    },
+    "device5_terrasse": {
+      "topic": "classroom/device5/telemetry",
+      "payload": {
+        "temperature": 18.2,
+        "humidity": 65.0,
+        "battery": 65,
+        "timestamp": 1704634200000
+      }
+    }
+  },
+  "events_examples": {
+    "motion": {
+      "topic": "classroom/device1/events",
+      "payload": {
+        "eventType": "motion_detected",
+        "severity": "info",
+        "timestamp": 1704634205000
+      }
+    },
+    "temperature_alert": {
+      "topic": "classroom/device2/events",
+      "payload": {
+        "eventType": "temperature_high",
+        "severity": "warning",
+        "value": 25.5,
+        "threshold": 25.0,
+        "timestamp": 1704634210000
+      }
+    },
+    "low_battery": {
+      "topic": "classroom/device5/events",
+      "payload": {
+        "eventType": "low_battery",
+        "severity": "warning",
+        "battery": 15,
+        "timestamp": 1704634215000
+      }
+    }
+  },
+  "cmd_examples": {
+    "reset": {
+      "topic": "classroom/device1/cmd",
+      "payload": {
+        "command": "reset",
+        "parameters": {
+          "hard": false
+        }
+      }
+    },
+    "calibrate": {
+      "topic": "classroom/device2/cmd",
+      "payload": {
+        "command": "calibrate",
+        "parameters": {
+          "sensor": "humidity"
+        }
+      }
+    },
+    "update_interval": {
+      "topic": "classroom/device3/cmd",
+      "payload": {
+        "command": "set_interval",
+        "parameters": {
+          "interval_ms": 60000
+        }
+      }
+    }
+  },
+  "status_examples": {
+    "normal": {
+      "topic": "classroom/device1/status",
+      "payload": {
+        "uptime": 3600000,
+        "version": "1.0.0",
+        "ipAddress": "192.168.1.100",
+        "signal": -45,
+        "freeMemory": 125000,
+        "heap": 180000
+      }
+    }
+  },
+  "flipper_examples": {
+    "button_a": {
+      "topic": "flipper/device1/a",
+      "payload": {
+        "button": "A",
+        "value": 1,
+        "timestamp": 1704634220000
+      }
+    },
+    "button_b": {
+      "topic": "flipper/device1/b",
+      "payload": {
+        "button": "B",
+        "value": 0,
+        "timestamp": 1704634225000
+      }
+    },
+    "button_c": {
+      "topic": "flipper/device2/c",
+      "payload": {
+        "button": "C",
+        "value": 1,
+        "timestamp": 1704634230000
+      }
+    },
+    "accelerometer": {
+      "topic": "flipper/device1/accel",
+      "payload": {
+        "x": 0.1,
+        "y": -0.05,
+        "z": 1.0,
+        "timestamp": 1704634235000
+      }
+    }
+  }
+}
